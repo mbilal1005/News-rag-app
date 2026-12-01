@@ -1,10 +1,10 @@
 fastapi
 uvicorn
-langchain
+langchain-core
 langchain-openai
 langchain-community
+langchain-text-splitters
 faiss-cpu
-openai
 psycopg2-binary
 feedparser
 pydantic
